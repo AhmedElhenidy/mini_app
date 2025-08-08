@@ -87,7 +87,7 @@ Before running this project, make sure you have:
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/AhmedElhenidy/mini_app.git
    cd mini_app
    ```
 
@@ -109,7 +109,6 @@ Before running this project, make sure you have:
 4. **View Favorite Count**: Check the badge on the heart icon in the app bar
 5. **Refresh**: Pull down on the list to refresh items
 6. **Persistence**: Favorite selections are automatically saved and restored
-
 
 ## 🏗️ Build for Production
 
